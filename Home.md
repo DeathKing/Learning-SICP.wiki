@@ -1,4 +1,9 @@
-Welcome to the Learning-SICP wiki!
+本Wiki用于组织、维护翻译工作时的琐碎事物。所有讨论在issue里面进行，文档整理在wiki里。
 
-+ [译名表](https://github.com/FoOTOo/Learning-SICP/wiki/译名表)
-+ [翻译约定](https://github.com/FoOTOo/Learning-SICP/wiki/Convention)
++ [翻译的流程](https://github.com/FoOTOo/Learning-SICP/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)
++ 翻译时的参考资料：
+  - [翻译的约定，关于译法的一些说明](https://github.com/FoOTOo/Learning-SICP/wiki/%E7%BF%BB%E8%AF%91%E7%BA%A6%E5%AE%9A)
+  - [译名表，欢迎随时补充](https://github.com/FoOTOo/Learning-SICP/wiki/%E8%AF%91%E5%90%8D%E8%A1%A8)
++ 其它杂物：
+  - [后期、打轴等需要用到的工具](https://github.com/FoOTOo/Learning-SICP/wiki/%E7%9B%B8%E5%85%B3%E5%B7%A5%E5%85%B7)
+  - [发布地址积下载地址](https://github.com/FoOTOo/Learning-SICP/wiki/%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80)
